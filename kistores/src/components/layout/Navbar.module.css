@@ -1,0 +1,97 @@
+/* src/components/layout/Navbar.module.css */
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: 64px;
+  background: rgba(13, 13, 26, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logoIcon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.logoName {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.logoTag {
+  display: block;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.trackBtn {}
+.trackLabel {
+  display: none;
+}
+@media (min-width: 480px) {
+  .trackLabel { display: inline; }
+}
+
+.langBtn {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+}
+
+.cartBtn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: var(--accent-dim);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--accent-light);
+  transition: all var(--duration) var(--ease);
+  cursor: pointer;
+}
+
+.cartBtn:hover {
+  background: rgba(124, 111, 233, 0.25);
+  border-color: var(--border-hover);
+  transform: scale(1.05);
+}
+
+.cartBtn .badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+}
